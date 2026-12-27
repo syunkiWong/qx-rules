@@ -1,0 +1,31 @@
+# Siri 中文直连
+HOST-SUFFIX,guzzoni.apple.com,DIRECT
+HOST-SUFFIX,siri.apple.com,DIRECT
+HOST,dejavu.apple.com,DIRECT
+HOST,sequoia.apple.com,DIRECT
+HOST-SUFFIX,smoot.apple.com,DIRECT
+# Apple PCC + ChatGPT 扩展，走美区节点
+HOST,gspe1-ssl.ls.apple.com,PROXY
+HOST,api-siri-prod.apple.com,PROXY
+HOST-SUFFIX,smp-device-content.apple.com,PROXY
+HOST-SUFFIX,issuer.apple.com,PROXY
+HOST-SUFFIX,ropes.apple.com,PROXY
+HOST,mask-api.icloud.com,PROXY
+HOST,mask-api.fe2.apple-dns.net,PROXY
+HOST,mask.icloud.com,PROXY
+HOST,mask-h2.icloud.com,PROXY
+HOST-SUFFIX,app.apple.com,PROXY
+HOST-SUFFIX,apple-relay.apple.com,PROXY
+HOST,apple-relay.mask.apple-dns.net,PROXY
+HOST-SUFFIX,apple-relay.cloudflare.com,PROXY
+HOST,apple-carry-relay.cloudflare.com,PROXY
+HOST-SUFFIX,apple-relay.fastly-edge.com,PROXY
+HOST-SUFFIX,apple-relay.akamaized.net,PROXY
+HOST-SUFFIX,cp4.cloudflare.com,PROXY
+HOST-SUFFIX,openai.com,PROXY
+HOST-SUFFIX,chatgpt.com,PROXY
+HOST-SUFFIX,chat.com,PROXY
+HOST-SUFFIX,oaistatic.com,PROXY
+HOST-SUFFIX,oaiusercontent.com,PROXY
+HOST-SUFFIX,oaistatsig.com,PROXY
+HOST,openai-api.arkoselabs.com,PROXY
